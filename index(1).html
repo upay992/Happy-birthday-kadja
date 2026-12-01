@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday, Kadja</title>
+<style>
+:root{--bg:#090909;--fg:#f4f1eb;--muted:#aaa49b;--line:#343434}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,sans-serif;line-height:1.7}
+main{max-width:850px;margin:auto;padding:28px 22px 80px}
+.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.eyebrow{letter-spacing:.3em;text-transform:uppercase;color:var(--muted);font-size:11px}
+h1,h2,.letter-title{font-family:Georgia,serif;font-weight:400}
+h1{font-size:clamp(42px,9vw,76px);line-height:1.05;margin:18px 0}
+h2{font-size:clamp(30px,6vw,46px);line-height:1.2}
+.date{color:var(--muted);letter-spacing:.2em;font-size:12px}
+section{padding:70px 0;border-top:1px solid var(--line)}
+.intro{color:var(--muted);max-width:520px}
+button{background:var(--fg);color:#111;border:0;padding:13px 22px;letter-spacing:.08em;cursor:pointer;margin-top:16px}
+button:hover{opacity:.8}
+.envelope{border:1px solid #777;padding:32px 20px;text-align:center;margin-top:28px;cursor:pointer;transition:.4s}
+.envelope.open{background:#f2eee7;color:#111}
+.letter{display:none;max-width:620px;margin:28px auto 0;text-align:left;white-space:pre-line}
+.envelope.open .letter{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:24px}
+.tile{border:1px solid var(--line);padding:22px;min-height:145px}
+.tile small{color:var(--muted);letter-spacing:.15em}
+.tile p{color:#d3cec6}
+.song{border:1px solid var(--line);padding:32px;text-align:center;margin-top:24px}
+.record{width:116px;height:116px;border:1px solid #aaa;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;background:repeating-radial-gradient(circle,#111 0 5px,#333 6px 7px)}
+.record span{width:24px;height:24px;border-radius:50%;background:#eee}
+.surprise{display:none;text-align:center;margin-top:24px;font-family:Georgia,serif;font-size:24px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding-top:30px}
+@media(max-width:520px){main{padding:18px 18px 60px}section{padding:52px 0}.tile{min-height:120px}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<div class="eyebrow">A little something for you</div>
+<h1>Happy Birthday,<br>Kadja.</h1>
+<div class="date">02 DECEMBER</div>
+<p class="intro">A small corner of the internet, made just for your special day.</p>
+<a href="#letter"><button>OPEN YOUR LETTER</button></a>
+</header>
+
+<section id="letter">
+<div class="eyebrow">01 — A little letter</div>
+<h2>Words from me to you.</h2>
+<div class="envelope" id="envelope" onclick="this.classList.toggle('open')">
+<div class="eyebrow">TAP TO OPEN</div>
+<div class="letter">
+<div class="letter-title">A Little Letter For You</div>
+
+Happy birthday, GEMBELLKUU
+
+Selamat bertambah usia yaa. Semoga di umur yang baru ini banyak hal baik datang ke hidup lu. Semoga semua yang lu harapkan bisa tercapai, dan semoga lu selalu punya alasan untuk tersenyum
+
+Seneng aja rasanya bisa kenal sama lu dan punya seseorang kayak lu di hari-hari gua
+
+Makasih udah jadi seseorang yang mewarnai hari-hari gua. Gua nggak tahu ke depannya bakal seperti apa, tapi gua harap hal-hal baik selalu ada untuk lu
+
+Tetap jadi GEMBELL yang gua kenal, jangan lupa jaga diri dan jangan terlalu keras sama diri sendiri
+
+Once again, happy birthday. I hope life treats you kindly
+
+With love,
+Someone who is happy to know you.
+</div>
+</div>
+</section>
+
+<section>
+<div class="eyebrow">02 — Our little memories</div>
+<h2>Little moments, kept here.</h2>
+<p class="intro">Tempat buat menyimpan hal-hal kecil yang punya cerita. Nanti bisa diganti dengan foto atau kenangan kalian.</p>
+<div class="grid">
+<div class="tile"><small>MEMORY 01</small><p>One of those moments I want to remember.</p></div>
+<div class="tile"><small>MEMORY 02</small><p>A little moment that became special.</p></div>
+<div class="tile"><small>MEMORY 03</small><p>More memories waiting to be made.</p></div>
+</div>
+</section>
+
+<section>
+<div class="eyebrow">03 — Little things about you</div>
+<h2>Things worth celebrating.</h2>
+<div class="grid">
+<div class="tile"><small>01</small><p>Your little ways of making ordinary days better.</p></div>
+<div class="tile"><small>02</small><p>The things that make you, you.</p></div>
+<div class="tile"><small>03</small><p>Simply being someone I'm glad to know.</p></div>
+</div>
+</section>
+
+<section>
+<div class="eyebrow">04 — Our song</div>
+<h2>A song for this little page.</h2>
+<div class="song"><div class="record"><span></span></div><p>OUR SONG</p><p class="intro">Tambahkan lagu pilihan kalian di sini nanti.</p></div>
+</section>
+
+<section>
+<div class="eyebrow">05 — One last surprise</div>
+<h2>Before you go...</h2>
+<p class="intro">There's just one more thing I want you to know.</p>
+<button onclick="document.getElementById('surprise').style.display='block';this.style.display='none'">REVEAL THE SURPRISE</button>
+<div class="surprise" id="surprise">I hope this new chapter is gentle with you, full of good things, and gives you many reasons to smile. Happy birthday, GEMBELLKUU.</div>
+</section>
+<footer>MADE WITH CARE · 02.12</footer>
+</main>
+</body>
+</html>
